@@ -1,28 +1,26 @@
-# Welcome to NimbusDeploy Doc
+# NimbusDeploy Documentation
 
 NimbusDeploy is a container-based deployment platform that enables centralized management of application deployments across environments.
 
 It provides a unified control plane to deploy, monitor, and manage applications using a consistent interface.
 
 ## Key Features
-🚀 Declarative Application Deployment 
+🚀 **Declarative Application Deployment** 
+: 
+Deploy applications using simple YAML configuration. For more information, see [Deploy an Application](user/deploy-application.md)
 
-Deploy applications using simple YAML configuration.
-➡️ See: [Deploy an Application](user/deploy-application.md)
+📊 **Application Monitoring**
+:
+Track application status and health in real time. For more information,
+see [Monitor Application](user/monitor-application.md).
 
-📊 Application Monitoring
-
-Track application status and health in real time.
-➡️ See: [Monitor Application](user/monitor-application.md)
-
-⚙️ Centralized Deployment Management
-
+⚙️ **Centralized Deployment Management**
+:
 Control application lifecycle through a unified API interface.
 
-🛠️ Configurable Runtime Behavior
-
-Modify system behavior using configuration settings.
-➡️ See: [Configuration Guide](configuration/key-configuration-settings.md)
+🛠️ **Configurable Runtime Behavior**
+:
+Modify system behavior using configuration settings. For more information, see [Configuration Guide](configuration/key-configuration-settings.md).
 
 ## Get Started with NimbusDeploy
 
