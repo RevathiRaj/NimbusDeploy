@@ -1,0 +1,27 @@
+site_name: NimbusDeploy Documentation
+
+nav:
+  - Home: index.md
+  - Release Notes: release-notes.md
+  - Overview Guide: overview-guide.md
+  - Getting Started: getting-started.md
+
+  - Installation:
+      - Overview: installation/index.md
+      - Prepare Environment: installation/environment-preparation.md
+      - Install: installation/install-nimbusdeploy.md
+
+  - User Guide:
+      - Overview: user/index.md
+      - Deploy: user/deploy-application.md
+      - Monitor: user/monitor-application.md
+
+  - Configuration:
+      - Overview: configuration/index.md
+      - Key Settings: configuration/key-configuration-settings.md
+      - Apply: configuration/apply-configuration.md
+
+  - Troubleshooting:
+      - Overview: troubleshooting/index.md
+      - Deployment Issues: troubleshooting/deployment-issues.md
+      - Service Issues: troubleshooting/service-issues.md
